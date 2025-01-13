@@ -57,11 +57,11 @@ MIDI to Guitar Audio Converter 是一个基于Karplus-Strong算法实现的MIDI�
 
 打开命令行终端（如PowerShell），导航到项目目录。
 
-![1736757821662](image/使用说明书-ZH/1736757821662.png)
+![1736757821662](zh/image/使用说明书-ZH/1736757821662.png)
 
 运行程序主文件（karplus_strong.py），程序将弹出文件选择对话框。
 
-![1736757851423](image/使用说明书-ZH/1736757851423.png)
+![1736757851423](zhimage/使用说明书-ZH/1736757851423.png)
 
 ### 3. 选择MIDI文件
 
