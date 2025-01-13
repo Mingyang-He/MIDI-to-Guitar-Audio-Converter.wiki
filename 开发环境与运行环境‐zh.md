@@ -1,9 +1,9 @@
 # **一、开发环境**
-### 1. 编程语言
+## 1. 编程语言
 - Python
-### 2. 操作系统
+## 2. 操作系统
 - Windows 11 专业版 24H2 26120.2200
-### 3. 开发平台
+## 3. 开发平台
 - **Visual Studio Code**
 
   版本: 1.95.1 (user setup)
@@ -23,7 +23,7 @@
   V8: 12.8.374.38-electron.0
 
   OS: Windows\_NT x64 10.0.26120
-### 3. Visual Studio Code 插件
+## 4. Visual Studio Code 插件
 - 名称: **Black Formatter**
 
   ID: ms-python.black-formatter
@@ -93,14 +93,14 @@
   版本: 3.4.3
 
   发布者: Weijan Chen
-### 5. 运行终端
+## 5. 运行终端
 - PowerShell 7.4.6
 
 
 # **二、运行环境**
-### 1. 解释器
+## 1. 解释器
 - Python  3.13.0
-### 2. 依赖库版本
+## 2. 依赖库版本
 - pip     24.3.1
 - os
 - sys
