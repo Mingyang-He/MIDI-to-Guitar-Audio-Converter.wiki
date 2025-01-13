@@ -57,11 +57,11 @@ MIDI to Guitar Audio Converter 是一个基于Karplus-Strong算法实现的MIDI�
 
 打开命令行终端（如PowerShell），导航到项目目录。
 
-![1736757821662](zh/image/使用说明书-ZH/1736757821662.png)
+![图片1](https://github.com/user-attachments/assets/7d43b8d8-a0c4-4b1e-80f4-c8f933e0e9a6)
 
 运行程序主文件（karplus_strong.py），程序将弹出文件选择对话框。
 
-![1736757851423](zhimage/使用说明书-ZH/1736757851423.png)
+![图片2](https://github.com/user-attachments/assets/d81bc1c1-b0fb-46e6-9f1a-7238fba383e5)
 
 ### 3. 选择MIDI文件
 
@@ -71,13 +71,13 @@ MIDI to Guitar Audio Converter 是一个基于Karplus-Strong算法实现的MIDI�
 
 程序将根据MIDI文件中的音符信息，利用Karplus-Strong算法生成对应的吉他音频信号。在生成过程中，程序将显示进度条等信息以指示处理进度。
 
-![1736757867351](image/使用说明书-ZH/1736757867351.png)
+![图片3](https://github.com/user-attachments/assets/b58c5386-aa4b-4af9-b4c5-c0dd5da8fb6e)
 
 ### 5. 保存音频文件
 
 生成完成后，程序将自动将吉他音频信号合并为一个WAV格式的单轨道音频文件。之后在终端显示保存的文件路径，并打开该文件所在的文件夹。默认将生成的音频文件保存在与MIDI文件相同的文件夹中。
 
-![1736757875035](image/使用说明书-ZH/1736757875035.png)
+![图片4](https://github.com/user-attachments/assets/9c3023d6-5cc9-440d-b614-fa0f5c2c2576)
 
 # **四、输入输出格式**
 
