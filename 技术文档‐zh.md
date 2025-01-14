@@ -105,11 +105,12 @@ $$
 
 其中， $N$ 是采样中音符的（近似）所需音高周期。 $x(n)$ 的定义如下：
 
-$$x(n)=\left\{
-\begin{array}
-{cc}u_n, & \quad|n=0,1,2,...,N-1 \\
-0, & \quad|n\geq N
-\end{array}\right.$$
+$$
+x(n)=\begin{cases}
+u_{n}, & \quad n=0,1,2,...,N-1 \\
+0, & \quad n\geq N
+\end{cases}
+$$
 
 其中， ${u}_{n}\in [-1,1]$ 是随机数。
 
