@@ -8,6 +8,6 @@
 ## ZH
 
 * [主页](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E4%B8%BB%E9%A1%B5)
-* [使用说明书](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6%E2%80%90)
-* [开发环境与运行环境](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83%E2%80%90)
-* [技术文档](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E2%80%90)
+* [使用说明书](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
+* [开发环境与运行环境](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E4%B8%8E%E8%BF%90%E8%A1%8C%E7%8E%AF%E5%A2%83)
+* [技术文档](https://github.com/Mingyang-He/MIDI-to-Guitar-Audio-Converter/wiki/%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3)
