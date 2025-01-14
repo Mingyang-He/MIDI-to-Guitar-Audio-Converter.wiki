@@ -94,23 +94,19 @@ $$
 （1）滤波器差分方程可以表示为：
 
 $$
-y\left ( {n} \right )=\frac {y\left ( {n-N} \right )+y\left ( {n-N-1} \right )} {2}+x\left ( {n} \right )
+y(n)=\frac{y(n-N)+y(n-N-1)}{2}+x(n)
 $$
 
 系统差分方程可以表示为：
 
 $$
-y\left ( {n} \right )=\frac {\sum ^{n-1}_{i=N} {y(n-i)}+\sum ^{n-1}_{i=N} {y(n-i-1)}} {2}+\sum ^{N-1}_{i=0} {x(n)}
+y(n)=\frac{\sum_{i=N}^{n-1}y(n-i)+\sum_{i=N}^{n-1}y(n-i-1)}{2}+\sum_{i=0}^{N-1}x(n)
 $$
 
-其中，$N$ 是采样中音符的（近似）所需音高周期。 $x\left ( {n} \right )$ 的定义如下：
+其中，$N$ 是采样中音符的（近似）所需音高周期。 $x(n)$ 的定义如下：
 
 $$
-x(n)=\left\{
-\begin{array}
-{cc}u_n, & n=0,1,2,...,N-1 \\
-0, & n\geq N
-\end{array}\right.
+x(n)=\left\{\begin{array}{cc}u_{n}, & \quad n=0,1,2,...,N-1\\ 0, & n\geq N\end{array}\right.
 $$
 
 其中， ${u}_{n}\in [-1,1]$ 是随机数。
@@ -123,7 +119,9 @@ $$
 
 （3）系统频率响应函数可以表示为：
 
-$$H\left ( {{e}^{j\omega {T}_{s}}} \right )=\frac {1} {1-\frac {1+{e}^{j\omega {T}_{s}}} {2}{e}^{-j\omega {N} {T}_{s}}}=\frac {1} {{1-e}^{-\pi f{T}_{s}}\cos {\left ( {\pi f{T}_{s}} \right ){e}^{-j2\pi fN{T}_{s}}}}$$
+$$
+H\left(e^{j\omega T_s}\right)=\frac{1}{1-\frac{1+e^{-j\omega T_s}}{2}e^{-j\omega NT_s}}=\frac{1}{1-e^{-\pi fT_s}\cos(\pi fT_s)e^{-j2\pi fNT_s}}
+$$
 
 其中， ${T}_{s}$ 是采样周期，单位为秒，其值为采样率 ${f}_{s}$ 的倒数。
 
