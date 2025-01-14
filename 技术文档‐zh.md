@@ -103,11 +103,13 @@ $$
 y(n)=\frac{\sum_{i=N}^{n-1}y(n-i)+\sum_{i=N}^{n-1}y(n-i-1)}{2}+\sum_{i=0}^{N-1}x(n)
 $$
 
-其中，$N$ 是采样中音符的（近似）所需音高周期。 $x(n)$ 的定义如下：
+其中， $N$ 是采样中音符的（近似）所需音高周期。 $x(n)$ 的定义如下：
 
-$$
-x(n)=\left\{\begin{array}{cc}u_{n}, & \quad n=0,1,2,...,N-1\\ 0, & n\geq N\end{array}\right.
-$$
+$$x(n)=\left\{
+\begin{array}
+{cc}u_n, & \quad|n=0,1,2,...,N-1 \\
+0, & \quad|n\geq N
+\end{array}\right.$$
 
 其中， ${u}_{n}\in [-1,1]$ 是随机数。
 
@@ -123,7 +125,7 @@ $$
 H\left(e^{j\omega T_s}\right)=\frac{1}{1-\frac{1+e^{-j\omega T_s}}{2}e^{-j\omega NT_s}}=\frac{1}{1-e^{-\pi fT_s}\cos(\pi fT_s)e^{-j2\pi fNT_s}}
 $$
 
-其中， ${T}_{s}$ 是采样周期，单位为秒，其值为采样率 ${f}_{s}$ 的倒数。
+其中， $`{T}_{s}`$ 是采样周期，单位为秒，其值为采样率 $`{f}_{s}`$ 的倒数。
 
 # **音高控制**
 
