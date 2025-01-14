@@ -1,14 +1,14 @@
 # **Table of Contents**
 
-[**Project Introduction**](#1-project-introduction)
+[**Project Introduction**](#Project-Introduction)
 
-[**Function Description**](#2-function-description)
+[**Function Description**](#Function-Description)
 
 1. MIDI File Reading
 2. Guitar Audio Generation
 3. Audio Signal Merging and Saving
 
-[**Operation Process**](#3-operation-process)
+[**Operation Process**](#Operation-Process)
 
 1. Install Dependencies
 2. Run the Program
@@ -16,12 +16,12 @@
 4. Generate Guitar Audio
 5. Save Audio File
 
-[**Input and Output Formats**](#4-input-and-output-formats)
+[**Input and Output Formats**](#Input-and-Output-Formats)
 
 1. Input Format
 2. Output Format
 
-[**Notes**](#5-notes)
+[**Notes**](#Notes)
 
 1. File Path
 2. Dependency Versions
