@@ -130,7 +130,7 @@ where $`{T}_{s}`$ is the sampling period in seconds, which is the reciprocal of 
 
 # **Pitch Control**
 
-By changing the length of the pitch period $N$, the fundamental frequency of the synthesized sound can be controlled, thereby achieving pitch control. Here $N\propto f$, where $f$ is the note frequency. For specific definitions and formulas, refer to the "1.2.1 Excitation" section.
+By changing the length of the pitch period $N$, the fundamental frequency of the synthesized sound can be controlled, thereby achieving pitch control. Here $N\propto f$, where $f$ is the note frequency. For specific definitions and formulas, refer to the "Excitation" section.
 
 # **Extended Algorithm**
 
